@@ -106,7 +106,7 @@ h2 { font-family: var(--display); font-weight: 400; font-size: clamp(26px, 3.4vw
 .card-body { padding: 18px 18px 22px; }
 .card h3 { font-family: var(--display); font-weight: 400; font-size: 24px; letter-spacing: .03em; text-transform: uppercase; margin: 0; }
 .card-kind { color: var(--red); font-size: 14.5px; margin: 2px 0 10px; }
-.card-desc { color: #d3c9c6; font-size: 16px; line-height: 1.65; margin: 0 0 14px; }
+.card-desc { color: #d3c9c6; font-size: 14px; line-height: 1.65; margin: 0 0 14px; }
 .card-tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .card-tags span, .chips span { font-size: 13.5px; border: 1px solid var(--line); padding: 3px 10px; border-radius: 3px; color: var(--dim); }
 .card.reveal.in-view { transition: opacity .7s, transform .7s, border-color .25s; }
@@ -369,7 +369,7 @@ body { font-size: 17px; }
 }
 
 .hero-text    { font-size: 21px; line-height: 1.7; }
-.card-desc    { font-size: 18px; line-height: 1.7; }
+.card-desc    { font-size: 14px; line-height: 1.7; }
 .job ul       { font-size: 18.5px; line-height: 1.75; }
 .step-text    { font-size: 18px; line-height: 1.6; }
 .edu-school   { font-size: 16.5px; }
