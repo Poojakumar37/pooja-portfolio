@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { profile } from "../data.js";
 import { heroCopy, stats, marquee } from "../extra.js";
 
@@ -62,13 +62,13 @@ export default function Hero() {
             <span>Pooja</span>
           </h1>
           <p className="hero-role">Full stack developer, React Native &amp; MERN</p>
-          <p className="hero-text">
-            {heroCopy.split(" ").map((w, i) => (
-              <span className="w" style={{ "--n": i }} key={i}>
-                {w}&nbsp;
-              </span>
-            ))}
-          </p>
+         <p className="hero-text">
+  {heroCopy.split(" ").map((w, i) => (
+    <Fragment key={i}>
+      <span className="w" style={{ "--n": i }}>{w}</span>{" "}
+    </Fragment>
+  ))}
+</p>
           <div className="hero-actions">
             <a className="btn btn-red" href="#projects">
               See my work
