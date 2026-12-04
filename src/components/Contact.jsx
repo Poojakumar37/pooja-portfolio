@@ -40,7 +40,7 @@ export default function Contact() {
       <footer>
         <div className="wrap foot">
           <span>© {new Date().getFullYear()} Pooja</span>
-          <span>Built with React &amp; Vite</span>
+          {/* <span>Built with React &amp; Vite</span> */}
         </div>
       </footer>
     </>
